@@ -228,10 +228,11 @@ body {
 </style>
 
 <div id="mobile-preview-close">
-<a style="color: #fff !important;" href="javascript:window.open('','_self').close();"> <img src="./Invoice Preview_files/arrow-back.png" style="float:left; margin:0 10px 0 0;"> Back to Creator</a>
-<a style="" href="javascript:window.print();"> <img src="./Invoice Preview_files/print.png" style="float:left; margin:0 10px 0 0;"> Print </a>
+<a style="color: #fff !important;" href="{{ route('invoices.index') }}"> Back to Invoices</a>
+<a style="" href="javascript:window.print();"> Print </a>
 
 </div>
+
 
 <script async="" src="./Invoice Preview_files/analytics.js.download"></script><script type="text/javascript">
 var beforePrint = function() {
