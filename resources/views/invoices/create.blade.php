@@ -27,7 +27,7 @@
             </div>
         @endif
 
-        <form action="{{ route('invoices.store') }}" method="POST" x-data="{ items: [{ description: 'Software development ({{ date('M', strtotime('last month')) }}\'{{ date('y', strtotime('last month')) }})', quantity: 1, unit_price: 2000.00 }] }">
+        <form action="{{ route('invoices.store') }}" method="POST" x-data="{ items: [{ description: 'Software development ({{ date('M', strtotime('last month')) }}\'{{ date('y', strtotime('last month')) }})', quantity: 1, unit_price: 2030.00 }] }">
             @csrf
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
